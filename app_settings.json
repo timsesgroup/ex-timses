@@ -1,7 +1,7 @@
 {
   "spreadsheetId": "1YOdn-LDDYayVTqhb2KeXJ2OPnZdwhi4mrDZRKeK_FtY",
   "sheetName": "Sheet1",
-  "appsScriptUrl": "https://script.google.com/macros/s/AKfycbzVdcp6V8kXlOrIJlgTXFFAOYOS6NyrvvP17g2EDkjKM2vvTz9MUIXh-VTiOKpmpLKlIA/exec",
+  "appsScriptUrl": "https://script.google.com/macros/s/AKfycbykk73yuNeZxdyPNjW_B0cbXD1wY5tEpP_DfvMc4IYX-k5EMQUOZ9uMx3YqR5wpokmYHA/exec",
   "defaultNotificationEmail": "geminitimses@gmail.com",
   "enableAutoEmail": true,
   "emailSubjectTemplate": "[Ex TIMSES] Postingan Konten Baru: {title} ({category})",
